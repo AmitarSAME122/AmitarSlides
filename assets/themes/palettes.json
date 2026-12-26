@@ -1,0 +1,107 @@
+{
+  "aurora": {
+    "nameFa": "شفق",
+    "nameEn": "Aurora",
+    "accent": "#397DEB",
+    "season": "all",
+    "occasion": "general"
+  },
+  "ocean": {
+    "nameFa": "اقیانوس",
+    "nameEn": "Ocean",
+    "accent": "#1499B7",
+    "season": "summer",
+    "occasion": "general"
+  },
+  "violet": {
+    "nameFa": "بنفش",
+    "nameEn": "Violet",
+    "accent": "#8062E7",
+    "season": "all",
+    "occasion": "general"
+  },
+  "sunset": {
+    "nameFa": "غروب",
+    "nameEn": "Sunset",
+    "accent": "#E97863",
+    "season": "autumn",
+    "occasion": "general"
+  },
+  "forest": {
+    "nameFa": "جنگل",
+    "nameEn": "Forest",
+    "accent": "#4D9870",
+    "season": "spring",
+    "occasion": "general"
+  },
+  "winter": {
+    "nameFa": "زمستان",
+    "nameEn": "Winter",
+    "accent": "#6D9FC8",
+    "season": "winter",
+    "occasion": "seasonal"
+  },
+  "spring": {
+    "nameFa": "بهار",
+    "nameEn": "Spring",
+    "accent": "#52A98B",
+    "season": "spring",
+    "occasion": "seasonal"
+  },
+  "autumn": {
+    "nameFa": "پاییز",
+    "nameEn": "Autumn",
+    "accent": "#C17A4A",
+    "season": "autumn",
+    "occasion": "seasonal"
+  },
+  "rose": {
+    "nameFa": "رز",
+    "nameEn": "Rose",
+    "accent": "#D85D91",
+    "season": "all",
+    "occasion": "special"
+  },
+  "summer": {
+    "nameFa": "تابستان",
+    "nameEn": "Summer",
+    "accent": "#E5A52E",
+    "season": "summer",
+    "occasion": "seasonal"
+  },
+  "nowruz": {
+    "nameFa": "نوروز",
+    "nameEn": "Nowruz",
+    "accent": "#239A78",
+    "season": "spring",
+    "occasion": "Nowruz"
+  },
+  "yalda": {
+    "nameFa": "شب یلدا",
+    "nameEn": "Yalda Night",
+    "accent": "#C53A63",
+    "season": "winter",
+    "occasion": "Yalda"
+  },
+  "newyear": {
+    "nameFa": "سال نو",
+    "nameEn": "New Year",
+    "accent": "#5A78D6",
+    "season": "winter",
+    "occasion": "New Year"
+  },
+  "corporate": {
+    "nameFa": "سازمانی",
+    "nameEn": "Corporate",
+    "accent": "#566477",
+    "season": "all",
+    "occasion": "business"
+  },
+  "monochrome": {
+    "nameFa": "تک‌رنگ",
+    "nameEn": "Monochrome",
+    "accent": "#7C8795",
+    "season": "all",
+    "occasion": "minimal"
+  }
+}

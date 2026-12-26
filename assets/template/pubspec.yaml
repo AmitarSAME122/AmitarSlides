@@ -1,0 +1,6 @@
+name: amitar_template_core
+description: Canonical native Dart template families and layout builder for AmitarSlides.
+publish_to: "none"
+version: 1.0.0
+environment:
+  sdk: ">=3.14.0 <4.0.0"
