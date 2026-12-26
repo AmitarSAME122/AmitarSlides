@@ -1,0 +1,1 @@
+Native Flutter runner scaffold is not included in this source snapshot. Use the standard Flutter CLI once from the project root: flutter create --platforms=ios,linux,macos .
