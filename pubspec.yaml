@@ -1,0 +1,114 @@
+name: amitar_slides
+description: AmitarSlides — a bilingual, template-driven presentation editor built with Flutter.
+publish_to: "none"
+version: 1.0.0
+environment:
+  sdk: ">=3.14.0 <4.0.0"
+  flutter: ">=3.50.1"
+
+dependencies:
+  amitar_template_core:
+    path: assets/template
+  archive: ^4.7.1
+  flutter:
+    sdk: flutter
+  fluentui_system_icons: ^1.1.273
+  material_ui: ^1.14.0
+  file_picker: ^13.6.3
+  file_selector: ^1.1.0
+  shared_preferences: ^2.5.6
+  pdf: ^3.14.0
+  printing: ^6.0.0
+  xml: ^7.2.0
+  url_launcher: ^6.3.3
+  web: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  # assets/template/ is a local Dart package dependency, not a runtime asset directory.
+  assets:
+    - assets/brand/AmitarSlides.png
+    - assets/brand/AmitarSlides-1024.png
+    - assets/brand/AmitarSlides-logo.png
+    - assets/brand/heart-beat.gif
+    - assets/fonts/OFL-1.1.txt
+    - assets/fonts/THIRD_PARTY_NOTICES.md
+  fonts:
+    - family: AmitarSans
+      fonts:
+        - asset: assets/fonts/NotoSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoSans-Bold.ttf
+          weight: 700
+    - family: AmitarArabic
+      fonts:
+        - asset: assets/fonts/NotoSansArabic-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoSansArabic-Bold.ttf
+          weight: 700
+    - family: AmitarNaskh
+      fonts:
+        - asset: assets/fonts/NotoNaskhArabic-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoNaskhArabic-Bold.ttf
+          weight: 700
+    - family: AmitarSerif
+      fonts:
+        - asset: assets/fonts/NotoSerif-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoSerif-Bold.ttf
+          weight: 700
+    - family: AmitarMono
+      fonts:
+        - asset: assets/fonts/NotoSansMono-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoSansMono-Bold.ttf
+          weight: 700
+    - family: CloudPersian
+      fonts:
+        - asset: assets/fonts/CloudPersian-400.ttf
+          weight: 400
+        - asset: assets/fonts/CloudPersian-500.ttf
+          weight: 500
+        - asset: assets/fonts/CloudPersian-600.ttf
+          weight: 600
+        - asset: assets/fonts/CloudPersian-700.ttf
+          weight: 700
+    - family: CloudLatin
+      fonts:
+        - asset: assets/fonts/CloudLatin-400.ttf
+          weight: 400
+        - asset: assets/fonts/CloudLatin-500.ttf
+          weight: 500
+        - asset: assets/fonts/CloudLatin-600.ttf
+          weight: 600
+        - asset: assets/fonts/CloudLatin-700.ttf
+          weight: 700
+    - family: CloudTinos
+      fonts:
+        - asset: assets/fonts/CloudTinos-400.ttf
+          weight: 400
+        - asset: assets/fonts/CloudTinos-700.ttf
+          weight: 700
+    - family: CloudTinosItalic
+      fonts:
+        - asset: assets/fonts/CloudTinosItalic-400.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/CloudTinosItalic-700.ttf
+          weight: 700
+          style: italic
+    - family: CloudSymbolsOne
+      fonts:
+        - asset: assets/fonts/CloudSymbolsOne-400.ttf
+          weight: 400
+    - family: CloudSymbolsTwo
+      fonts:
+        - asset: assets/fonts/CloudSymbolsTwo-400.ttf
+          weight: 400
+
